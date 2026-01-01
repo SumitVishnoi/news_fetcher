@@ -18,7 +18,7 @@ const Content = ({data}) => {
     <h2 className="card-title line-clamp-2">{data?.title}</h2>
     <p className='line-clamp-3'>{data?.description}</p>
     <div className="card-actions justify-end">
-      <button className="btn badge-outline" onClick={()=> window.open(data?.url)}>Read More</button>
+      <button className={`btn badge-outline ${theme && "text-white"}`} onClick={()=> window.open(data?.url)}>Read More</button>
     </div>
   </div>
 </div>
